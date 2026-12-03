@@ -3,430 +3,171 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="ATLAS identity is an Identity Routing Fabric: your personal internet identity, distinct personas and geographic endpoints, managed from one account.">
+  <meta name="description" content="Layer9i makes ATLAS identity and runs the network it uses: your internet identity, how your privacy is handled, and Layer9i's public network record.">
   <link rel="canonical" href="https://layer9i.com/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Layer9i">
   <meta property="og:url" content="https://layer9i.com/">
-  <meta property="og:title" content="ATLAS identity: the Identity Routing Fabric | Layer9i">
-  <meta property="og:description" content="ATLAS identity is an Identity Routing Fabric: your personal internet identity, distinct personas and geographic endpoints, managed from one account.">
-  <meta property="og:image" content="https://layer9i.com/assets/home/hero-poster.jpg">
-  <meta property="og:image:alt" content="ATLAS identity: The Internet changes around you, ATLAS identity gives you control and privacy.">
+  <meta property="og:title" content="Layer9i: internet identity, privacy and our own network">
+  <meta property="og:description" content="Layer9i makes ATLAS identity and runs the network it uses: your internet identity, how your privacy is handled, and Layer9i's public network record.">
+  <meta property="og:image" content="https://layer9i.com/assets/brand/atlas-share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Layer9i Atlas: your own identity, across every service and network.">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://layer9i.com/#org","name":"Layer9i","legalName":"Layer9i, Inc.","url":"https://layer9i.com/","email":"info@layer9i.com","sameAs":["https://research.layer9i.com/","https://www.instagram.com/layer9i/","https://play.google.com/store/apps/details?id=com.layer9i.atlas"],"logo":"https://layer9i.com/assets/brand/layer9i-logo.png"},{"@type":"WebSite","@id":"https://layer9i.com/#site","name":"ATLAS identity","alternateName":["ATLAS identity by Layer9i","Layer9i Atlas"],"url":"https://layer9i.com/","publisher":{"@id":"https://layer9i.com/#org"},"about":{"@id":"https://layer9i.com/#app"}},{"@type":"SoftwareApplication","@id":"https://layer9i.com/#app","name":"ATLAS identity","alternateName":"ATLAS identity by Layer9i","url":"https://layer9i.com/","description":"ATLAS identity gives you one identity you hold, that follows you across Wi-Fi, mobile data and every device, and that sites can trust without anyone watching what you do. Trusted - Private - In control.","applicationCategory":"SecurityApplication","operatingSystem":"iOS, macOS, Windows, Android","installUrl":"https://play.google.com/store/apps/details?id=com.layer9i.atlas","sameAs":["https://play.google.com/store/apps/details?id=com.layer9i.atlas"],"offers":[{"@type":"Offer","name":"Individual plan, 2 devices","price":"7.99","priceCurrency":"USD","eligibleRegion":"US","url":"https://layer9i.com/#pricing"},{"@type":"Offer","name":"Family plan, up to 5 devices","price":"11.99","priceCurrency":"USD","eligibleRegion":"US","url":"https://layer9i.com/#pricing"}],"author":{"@id":"https://layer9i.com/#org"},"publisher":{"@id":"https://layer9i.com/#org"},"image":"https://layer9i.com/assets/brand/atlas-identity-logo.png","screenshot":"https://layer9i.com/assets/home/hero-poster.jpg","video":{"@type":"VideoObject","@id":"https://layer9i.com/atlas/video/#video","name":"ATLAS identity overview","description":"A three-minute overview of ATLAS identity: one identity you hold, that follows you across every device, and that sites can trust.","thumbnailUrl":"https://layer9i.com/assets/video/atlas-identity-overview-poster.jpg","uploadDate":"2026-09-17","duration":"PT3M14S","contentUrl":"https://layer9i.com/assets/video/atlas-identity-overview.mp4","url":"https://layer9i.com/atlas/video/","inLanguage":"en"}}]}</script>
-  <title>ATLAS identity: the Identity Routing Fabric | Layer9i</title>
-  <link rel="alternate" type="application/rss+xml" title="ATLAS identity news" href="https://layer9i.com/news/feed.xml">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://layer9i.com/#org","name":"Layer9i","legalName":"Layer9i, Inc.","url":"https://layer9i.com/","email":"info@layer9i.com","logo":"https://layer9i.com/assets/brand/layer9i-logo.png","sameAs":["https://research.layer9i.com/","https://www.instagram.com/layer9i/","https://www.linkedin.com/company/layer9i/"]},{"@type":"WebSite","@id":"https://layer9i.com/#site","name":"Layer9i","url":"https://layer9i.com/","publisher":{"@id":"https://layer9i.com/#org"}}]}</script>
+  <title>Layer9i: internet identity, privacy and our own network</title>
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" type="image/png" href="/favicon-32.png" sizes="32x32">
   <link rel="icon" type="image/png" href="/favicon-192.png" sizes="192x192">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
-<style>
-.ai{white-space:nowrap}.ai b{font-weight:700;letter-spacing:.01em}.ai i{font-style:normal;font-weight:300;font-size:.8em}
-
-:root{--night:#050A1C;--fg:#FFFFFF;color-scheme:dark}
-body{margin:0;background:var(--night);color:var(--fg)}
-a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #009A00;outline-offset:3px}
-.wrap{max-width:1240px;margin:0 auto;padding:0 40px;box-sizing:border-box}
-.phones{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
-.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:end}
-.plat{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
-.navlinks{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 28px;min-width:0}
-img[src*="assets/home/"]{filter:hue-rotate(-85deg) saturate(1.05)}
-img[src*="assets/home/app-"],img[src*="assets/home/changed"],img[src*="assets/home/working"],img[src*="assets/home/identity-v3"]{filter:none}
-.herobox{background-color:#050A1C}
-@media (max-width:760px){
-.herobox{aspect-ratio:auto!important}
-.herobox video{height:auto!important;aspect-ratio:1280/540}
-.hero-shade{display:none!important}
-.hero-title{position:static!important;font-size:clamp(26px,8vw,40px)!important;padding:20px 16px 0;text-shadow:none!important}
-.hero-para{position:static!important;transform:none!important;width:auto!important;font-size:16px!important;line-height:1.5!important;padding:14px 18px 22px;text-shadow:none!important;text-align:center!important;text-align-last:center!important}
-}
-@media (max-width:480px){
-.dl-row{gap:12px!important;grid-template-columns:repeat(2,156px)!important}
-.dl-row>*{width:156px!important;height:46px!important}
-.dl-row>a:not([href*="play.google"]),.dl-row>div{padding:0 8px!important;gap:8px!important}
-.dl-row>a:not([href*="play.google"]) picture,.dl-row>div picture{width:38px!important;height:38px!important}
-.dl-row>a:not([href*="play.google"]) picture img,.dl-row>div picture img{width:50px!important;margin:-6px 0 0 -6px!important}
-.dl-row span{font-size:10px!important}
-.dl-row span b{font-size:15px!important}
-.dl-row a[href*="play.google"] img{width:176px!important;margin:-11px 0 0 -11px!important}
-}
-.pledges{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
-@media (max-width: 1080px){.phones{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:56px}#real .pledges{grid-template-columns:repeat(2,minmax(0,1fr)) !important}}
-@media (max-width: 1080px){.plat{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 32px}.dl-row{display:grid !important;grid-template-columns:repeat(2,200px);justify-content:center}}
-@media (max-width: 480px){.plat{grid-template-columns:minmax(0,1fr)}}
-@media (max-width: 760px){
- .wrap{padding:0 16px}
- .phones{grid-template-columns:minmax(0,1fr)}
- .split{grid-template-columns:minmax(0,1fr);gap:28px}
- .plat{grid-template-columns:repeat(2,minmax(0,1fr))}
- .pledges{grid-template-columns:minmax(0,1fr) !important;gap:32px}
- .navlinks{display:none}
- .h1{font-size:44px !important}
- .h2{font-size:34px !important}
- .cap{font-size:20px !important}
-}
-@media (prefers-reduced-motion: reduce){video{display:none}}
-
-#morebtn{all:unset;cursor:pointer;box-sizing:border-box;padding:14px 34px;border:2px solid #009A00;border-radius:999px;font:600 18px Montserrat,system-ui,sans-serif;color:#fff;background:rgba(0,154,0,.12);transition:background .2s}
-#morebtn:hover{background:rgba(0,154,0,.3)}#morebtn:focus-visible{outline:3px solid #6CFF8A;outline-offset:3px}
-#morebtn:after{content:" \25BE";color:#009A00}#morebtn[aria-expanded=true]:after{content:" \25B4"}
-/* v4: Layer tabs stick out of the left edge of the screen; click one and its panel slides out, the tabs ride on the panel edge (desktop and phone) */
-:root{--pw:min(380px,86vw)}
-.ltabs{position:absolute;left:0;top:150px;transform:none;z-index:62;display:flex;flex-direction:column;gap:10px;transition:transform .28s ease}
-body.lopen .ltabs{transform:translateX(var(--pw))}
-.ltab{all:unset;box-sizing:border-box;cursor:pointer;width:44px;padding:18px 0;border-radius:0 14px 14px 0;background:linear-gradient(180deg,#0B7A2C,#009A00);color:#fff;box-shadow:4px 6px 18px rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;transition:width .2s,filter .2s}
-.ltab:hover{width:50px;filter:brightness(1.12)}
-.ltab[aria-expanded=true]{background:linear-gradient(180deg,#0A1230,#0F1C4A);box-shadow:none;border:2px solid #009A00;border-left:0}
-.ltab:focus-visible{outline:3px solid #6CFF8A;outline-offset:2px}
-.ltab .lt-k{writing-mode:vertical-rl;transform:rotate(180deg);font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;white-space:nowrap}
-.ltab .lt-n{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-#lscrim{position:fixed;inset:0;background:rgba(2,5,16,.55);z-index:60;opacity:0;transition:opacity .25s}
-#lscrim.on{opacity:1}
-#ldrawer{position:fixed;top:0;left:0;bottom:0;width:var(--pw);z-index:61;background:#0A1230;color:#fff;border-right:3px solid #009A00;box-shadow:12px 0 40px rgba(0,0,0,.5);padding:72px 28px 28px;transform:translateX(-102%);transition:transform .28s ease;visibility:hidden;overflow:auto}
-#ldrawer.on{transform:none;visibility:visible}
-#ldrawer #ld-k{margin:0;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#009A00;font-weight:700}
-#ldrawer h3{margin:8px 0 0;font-size:34px;line-height:1.1;font-weight:700}
-#ldrawer #ld-t{margin:16px 0 0;font-size:19px;line-height:1.5;color:#C9D3F2}
-#lclose{all:unset;cursor:pointer;position:absolute;top:14px;right:18px;font-size:40px;line-height:1;color:#C9D3F2;padding:4px 10px}
-#lclose:focus-visible{outline:3px solid #6CFF8A}
-@media (max-width:560px){section{padding-left:30px !important;padding-right:0 !important}.ltab{width:30px;padding:12px 0}.ltab:hover{width:30px}.ltab .lt-k{font-size:11px;letter-spacing:.12em}#ldrawer{padding:64px 20px 24px}}
-@media (prefers-reduced-motion:reduce){#ldrawer,#lscrim,.ltabs{transition:none}}
-</style>
-
-<style>body, section, .wrap, figcaption, .hero-para, p, h1, h2 { font-family: "Montserrat", system-ui, sans-serif; }</style><style>
-/* v3 phone style, copied from the "Coming Soon" ad outline: brushed-silver rim, black screen border, big pill island, buttons both sides */
-.phone{position:relative;display:inline-block;padding:1.3%;border-radius:13.2%/6.5%;background:linear-gradient(120deg,#f4f6f7 0%,#9aa1a8 14%,#e3e6e9 30%,#6c737a 55%,#dfe2e5 78%,#8b9298 100%);box-shadow:0 40px 60px -20px rgba(0,120,40,.40),0 18px 34px rgba(5,20,12,.35),inset 0 0 0 1px rgba(255,255,255,.85)}
-.phone img{display:block;width:100%;height:auto;box-sizing:border-box;border:3px solid #07090b;padding-top:11%;border-radius:12.4%/6.1%;background:#fff}
-.phone:before{content:"";position:absolute;top:3.6%;left:50%;transform:translateX(-50%);width:29%;aspect-ratio:3.4;border-radius:99px;background:#05070a;z-index:2}
-.phone:after{content:"";position:absolute;right:-3px;top:24%;width:3px;height:13%;border-radius:0 3px 3px 0;background:linear-gradient(#c3c8cd,#6c737a)}
-.phone .sb{position:absolute;z-index:3;top:3.3%;left:10%;right:9%;height:20px;display:flex;justify-content:space-between;align-items:center;font:600 11px Montserrat,Arial,sans-serif;color:#111;pointer-events:none}
-.phone .sb i{display:inline-block;width:22px;height:10px;border:1.5px solid #111;border-radius:3px;position:relative}.phone .sb i:after{content:"";position:absolute;inset:1px;background:#111;border-radius:1px}
-img.row{display:block;width:min(300px,70vw);height:auto;filter:drop-shadow(0 26px 34px rgba(0,0,0,.5))}
-.pair .cut{display:block;width:min(560px,92vw);height:auto;filter:drop-shadow(0 30px 40px rgba(0,0,0,.45))}.pair{position:relative;display:flex;justify-content:center;align-items:flex-start;margin:64px auto 0;max-width:640px;padding-bottom:70px;background:radial-gradient(ellipse 60% 20% at 50% 80%,rgba(21,149,57,.5),transparent 100%)}
-.pair .phone{width:min(300px,46vw);transform:rotate(4deg)}
-.pair .phone:first-child{z-index:2}.pair .phone+.phone{width:min(270px,42vw);margin-left:6px;margin-top:70px;transform:rotate(4deg)}
-.stage{position:relative;width:100%;max-width:520px}
-.stage svg{position:absolute;left:0;right:0;bottom:0;width:100%;height:46%}
-.stage .p1{position:absolute;left:6%;top:0%;width:41%;transform:rotate(-4deg);z-index:2}
-.stage .p2{position:absolute;right:5%;top:7%;width:41%;transform:rotate(4deg);z-index:1}
-</style>
-<style>:root{--accent:#009A00;--accent-dark:#009A00}</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    :root{--night:#050A1C;--soft:#C9D3F2;--muted:#8E9AC2;--line:#1E2848;--blue:#2F7BFF;--violet:#7A5CFF;--cyan:#3FD8FF;color-scheme:dark}
+    *{box-sizing:border-box}
+    html{background:var(--night);scroll-behavior:smooth}
+    body{margin:0;color:#fff;font:16px/1.65 'Montserrat',system-ui,sans-serif;background:var(--night)}
+    .wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+    .glow{background:radial-gradient(55% 60% at 50% 0%,rgba(47,123,255,.34),transparent 70%),radial-gradient(35% 50% at 85% 30%,rgba(122,92,255,.22),transparent 70%)}
+    .hero{text-align:center;padding:64px 0 56px}
+    .hero img{width:min(520px,84%);height:auto;display:block;margin:0 auto 34px}
+    h1{font-size:clamp(30px,5.2vw,52px);font-weight:300;line-height:1.18;margin:0 auto 18px;max-width:880px}
+    h1 strong{font-weight:600}
+    .lead{max-width:700px;margin:0 auto;color:var(--soft);font-size:18px}
+    section.block{border-top:1px solid var(--line);padding:58px 0}
+    .eyebrow{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--cyan);font-weight:600;margin:0 0 10px}
+    h2{font-size:clamp(25px,3.6vw,36px);font-weight:300;line-height:1.25;margin:0 0 14px;max-width:760px}
+    h3{font-size:18px;font-weight:600;margin:0 0 6px}
+    .intro{color:var(--soft);max-width:740px;margin:0 0 28px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
+    .tile{background:rgba(255,255,255,.05);border:1px solid rgba(201,211,242,.18);border-radius:18px;padding:22px}
+    .tile p{margin:0;color:var(--soft);font-size:15px}
+    .note{margin:22px 0 0;border-left:3px solid var(--blue);padding:4px 0 4px 18px;color:var(--soft);max-width:800px}
+    .msg{font-weight:600;font-size:clamp(18px,2.4vw,23px);line-height:1.5;margin:28px 0 0;max-width:800px}
+    a.text{color:var(--cyan)}
+    .scroll{overflow-x:auto;border:1px solid rgba(201,211,242,.2);border-radius:16px}
+    table{border-collapse:collapse;width:100%;min-width:520px;font-size:15px}
+    th,td{text-align:left;padding:13px 18px;border-bottom:1px solid var(--line);vertical-align:top}
+    th{color:var(--muted);font-weight:500;width:230px}
+    td{color:#fff}
+    tr:last-child th,tr:last-child td{border-bottom:0}
+    .product{display:flex;gap:28px;flex-wrap:wrap;align-items:center;justify-content:space-between;background:linear-gradient(135deg,rgba(47,123,255,.26),rgba(122,92,255,.26));border:1px solid rgba(122,160,255,.45);border-radius:24px;padding:32px}
+    .product img{height:84px;width:auto}
+    .product div{flex:1 1 320px}
+    .product p{color:var(--soft);margin:0}
+    a.btn{display:inline-block;padding:15px 26px;border-radius:999px;font-weight:600;text-decoration:none;color:#fff;background:#1f5fd6}
+    a:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+  
+    .hero picture,.product picture{display:block}
+  </style>
 </head>
 <body>
-<div style="font-family: 'Montserrat', system-ui, sans-serif; color: #FFFFFF; background: #050A1C">
-
-<header class="site-header"><div style="position: relative; z-index: 2; background: #050A1C; color: #FFFFFF; font-family: 'Montserrat', system-ui, sans-serif">
-<div style="max-width: 1240px; margin: 0 auto; padding: 0 16px; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; height: 84px">
-<a href="index.html" aria-label="Layer9i, makers of ATLAS identity: home" style="display: flex; align-items: center; gap: clamp(8px, 1.6vw, 16px); text-decoration: none">
-<picture style="display: block"><source srcset="assets/brand/layer9i-logo.webp" type="image/webp"><img src="assets/brand/layer9i-logo.png" alt="Layer9i" width="900" height="260" style="height: clamp(18px, 5vw, 40px); width: auto; display: block"></picture>
-<span aria-hidden="true" style="align-self: center; width: 1px; height: clamp(22px, 6vw, 48px); background: linear-gradient(transparent, #009A00, transparent)"></span>
-<picture style="display: block"><source srcset="assets/brand/atlas-lockup-green.webp" type="image/webp"><img src="assets/brand/atlas-lockup-green.png" alt="ATLAS identity" width="1569" height="657" style="height: clamp(34px, 8vw, 72px); width: auto; display: block"></picture>
-</a>
-<nav class="navlinks" aria-label="Main" style="font-size: 15px; font-weight: 500">
-<a href="index.html#story" style="color: #C9D3F2; text-decoration: none; margin: 0 12px">How it works</a>
-<a href="index.html#app" style="color: #C9D3F2; text-decoration: none; margin: 0 12px">The app</a>
-<a href="trust.html" style="color: #C9D3F2; text-decoration: none; margin: 0 12px">Privacy</a>
-<a href="index.html#pricing" style="color: #C9D3F2; text-decoration: none; margin: 0 12px">Pricing</a>
-<a href="https://identity.layer9i.com/subscribe" style="color: #FFFFFF; font-weight: 600; text-decoration: none; margin: 0 12px">Subscribe</a>
-<a href="news/" style="color: #C9D3F2; text-decoration: none; margin: 0 12px">What&#8217;s new</a>
+<header class="site-header"><div style="background: #050A1C; border-bottom: 1px solid #1E2848; font-family: 'Montserrat', system-ui, sans-serif">
+<div style="max-width: 1100px; margin: 0 auto; padding: 14px 20px; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; min-height: 84px">
+<a href="index.html" aria-label="Layer9i home" style="display: block"><picture style="display: block"><source srcset="assets/brand/layer9i-logo.webp" type="image/webp"><img src="assets/brand/layer9i-logo.png" alt="Layer9i" width="900" height="260" style="height: 36px; width: auto; display: block"></picture></a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 6px 26px; font-size: 15px; font-weight: 500">
+<a href="index.html#identity" style="color: #C9D3F2; text-decoration: none">Identity</a>
+<a href="index.html#privacy" style="color: #C9D3F2; text-decoration: none">Privacy</a>
+<a href="index.html#network" style="color: #C9D3F2; text-decoration: none">Our network</a>
+<a href="index.html#company" style="color: #C9D3F2; text-decoration: none">Company</a>
+<a href="https://atlasidentity.net/" style="color: #C9D3F2; text-decoration: none">ATLAS identity</a>
 </nav>
 </div>
-</div>
-</header>
+</div></header>
 
-<section id="top" style="padding: 20px 0 32px">
+<main id="top">
+    <div class="glow"><div class="wrap hero">
+      <picture><source srcset="assets/brand/layer9i-logo.webp" type="image/webp"><img loading="lazy" decoding="async" src="assets/brand/layer9i-logo.png" alt="Layer9i" width="900" height="260"></picture>
+      <h1>Layer9i is the company behind <strong>ATLAS identity and the network it uses.</strong></h1>
+      <p class="lead">One company stands behind both: the identity you manage, and the internet addresses your connection appears from.</p>
+    </div></div>
 
-<nav class="ltabs" aria-label="The three layers"><button type="button" class="ltab" data-i="0" aria-expanded="false" aria-controls="ldrawer"><span class="lt-k">Layer 1</span><span class="lt-n">Protect</span></button><button type="button" class="ltab" data-i="1" aria-expanded="false" aria-controls="ldrawer"><span class="lt-k">Layer 2</span><span class="lt-n">Personas</span></button><button type="button" class="ltab" data-i="2" aria-expanded="false" aria-controls="ldrawer"><span class="lt-k">Layer 3</span><span class="lt-n">Paths</span></button></nav>
-<div id="lscrim" hidden></div>
-<aside id="ldrawer" role="dialog" aria-modal="true" aria-labelledby="ld-h" aria-hidden="true"><button type="button" id="lclose" aria-label="Close">&times;</button><p id="ld-k"></p><h3 id="ld-h"></h3><p id="ld-t"></p></aside>
+    <section class="block" id="identity"><div class="wrap">
+      <p class="eyebrow">Identity</p>
+      <h2>Identity is where Atlas starts.</h2>
+      <p class="intro">Your personal internet identity is the foundation of Atlas and is yours to manage independently of the internet you are using.</p>
+      <div class="grid">
+        <div class="tile"><h3>Identity</h3><p>It belongs to the individual, rather than being defined solely by the internet connection or provider they happen to be using.</p></div>
+        <div class="tile"><h3>Personas</h3><p>Distinct personas for your internet activities, such as Business, Personal or Other, each with its own settings and geographic endpoints.</p></div>
+        <div class="tile"><h3>Geographic endpoints</h3><p>Personas can be mapped to multiple locations, and changed as needed without changing your other personas.</p></div>
+        <div class="tile"><h3>Identity Routing Fabric</h3><p>The underlying system that brings identity, personas and internet pathways together, managed from one account.</p></div>
+      </div>
+      <p class="msg">One person. One device. Multiple personas. Multiple geographic endpoints. One coordinated system.</p>
+    </div></section>
 
-<div class="wrap hero-row" style="display:flex; gap:88px; align-items:center; justify-content:center; flex-wrap:wrap">
-<div class="hero-l" style="flex:0 1 440px">
-<div id="roll" role="group" aria-roledescription="carousel" aria-label="Three things Atlas does" aria-live="polite">
-<div class="rs on"><h1>You choose the <span class="g">location.</span></h1><p>Sites see that one instead of where you actually are.</p></div>
-<div class="rs"><h1>You keep work and personal <span class="g">separate.</span></h1><p>Each can show a different location.</p></div>
-<div class="rs"><h1>You set it <span class="g">once</span> in Atlas.</h1><p>It stays that way across all your devices.</p></div>
-</div>
-<style>
-#roll{position:relative;transition:height .4s ease}
-#roll .rs{position:absolute;top:0;left:0;right:0;opacity:0;transform:translateY(10px);transition:opacity .6s ease,transform .6s ease;pointer-events:none}
-#roll .rs.on{opacity:1;transform:none;pointer-events:auto}
-#roll h1{margin:0;font-size:clamp(26px,4.6vw,38px);line-height:1.15;font-weight:300;letter-spacing:-.025em;color:#fff}
-#roll h1 .g{font-weight:700;color:#009A00}
-#roll p{margin:12px 0 0;font-size:19px;line-height:1.45;color:#C9D3F2}
-@media (prefers-reduced-motion:reduce){#roll{height:auto!important}#roll .rs{position:static;opacity:1;transform:none;margin-bottom:18px}#roll h1{font-size:22px}}
-@media (max-width:760px){
-.hero-row{flex-direction:column!important;flex-wrap:nowrap!important;gap:0!important;justify-content:flex-start!important;align-items:stretch!important}
-.hero-l{display:contents!important}
-.hero-row>*,.hero-l>*{flex:none!important;width:100%;margin:0!important}
-#roll{order:1;margin-bottom:10px!important}
-.hero-l>p{order:2;margin-bottom:10px!important}
-.hero-r{order:3}
-.hero-avail{order:4;margin-top:14px!important}
-.avail-row{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px!important}
-.avail-row>*{width:100%!important}
-#roll h1{font-size:24px;line-height:1.12}
-#roll p{margin:6px 0 0;font-size:16px;line-height:1.35}
-}
-</style>
-<script>
-(function(){var s=document.querySelectorAll('#roll .rs'),i=0,box=document.getElementById('roll'),hold=false;
-if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
-function fit(){box.style.height=s[i].offsetHeight+'px'}fit();addEventListener('resize',fit);addEventListener('load',fit);
-box.addEventListener('mouseenter',function(){hold=true});box.addEventListener('mouseleave',function(){hold=false});
-setInterval(function(){if(hold||document.hidden)return;s[i].classList.remove('on');i=(i+1)%s.length;s[i].classList.add('on');fit()},4500);})();
-</script>
-<p style="margin:18px 0 0; font-size:20px; line-height:1.45; color:#fff; font-weight:500"><span class="ai"><b>ATLAS</b> <i>identity</i></span> keeps your connection private and lets you choose where you appear online.</p>
-<p style="margin:12px 0 0; font-size:16px; line-height:1.5; color:#C9D3F2">Today, every site and network sees where you connect from. You decide.</p>
-<div class="hero-avail" style="margin-top:26px"><p style="margin: 0 0 8px; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #8A96BF">Available on</p>
-<div class="avail-row" style="display: flex; gap: 12px; justify-content: flex-start; flex-wrap: wrap">
-<a href="https://apps.apple.com/us/app/atlas-identity/id6808464373" style="display: flex; align-items: center; justify-content: center; gap: 8px; width: 156px; height: 46px; box-sizing: border-box; padding: 0 8px; border: 1px solid #5A6690; border-radius: 10px; background: #000000; color: #FFFFFF; text-decoration: none" target="_blank" rel="noopener noreferrer"><picture style="display: block; width: 34px; height: 34px; overflow: hidden; border-radius: 8px"><source srcset="assets/brand/atlas-app-icon.webp" type="image/webp"><img loading="lazy" decoding="async" src="assets/brand/atlas-app-icon.png" alt="ATLAS identity app icon" width="160" height="160" style="display: block; width: 45px; max-width: none; height: auto; margin: -5.5px 0 0 -5.5px"></picture><span style="display: block; white-space: nowrap; text-align: left; font-size: 10px; line-height: 1.2; font-weight: 400">Download on the<br><b style="font-size: 15px; font-weight: 600">App Store</b></span></a>
-<a href="https://play.google.com/store/apps/details?id=com.layer9i.atlas" style="display: block; width: 156px; height: 46px; overflow: hidden; border-radius: 10px" target="_blank" rel="noopener noreferrer"><picture style="display: block"><source srcset="assets/brand/google-play-badge.webp" type="image/webp"><img loading="lazy" decoding="async" src="assets/brand/google-play-badge.png" alt="Get it on Google Play" width="646" height="250" style="display: block; width: 179px; max-width: none; height: auto; margin: -11.3px 0 0 -11.3px"></picture></a>
-<a href="https://apps.apple.com/us/app/atlas-identity/id6808464373" style="display: flex; align-items: center; justify-content: center; gap: 8px; width: 156px; height: 46px; box-sizing: border-box; padding: 0 8px; border: 1px solid #5A6690; border-radius: 10px; background: #000000; color: #FFFFFF; text-decoration: none" target="_blank" rel="noopener noreferrer"><picture style="display: block; width: 34px; height: 34px; overflow: hidden; border-radius: 8px"><source srcset="assets/brand/atlas-app-icon.webp" type="image/webp"><img loading="lazy" decoding="async" src="assets/brand/atlas-app-icon.png" alt="ATLAS identity app icon" width="160" height="160" style="display: block; width: 45px; max-width: none; height: auto; margin: -5.5px 0 0 -5.5px"></picture><span style="display: block; white-space: nowrap; text-align: left; font-size: 10px; line-height: 1.2; font-weight: 400">Download for<br><b style="font-size: 15px; font-weight: 600">Mac</b></span></a>
-<a href="https://identity.layer9i.com/downloads.html" style="display: flex; align-items: center; justify-content: center; gap: 8px; width: 156px; height: 46px; box-sizing: border-box; padding: 0 8px; border: 1px solid #5A6690; border-radius: 10px; background: #000000; color: #FFFFFF; text-decoration: none" target="_blank" rel="noopener noreferrer"><picture style="display: block; width: 34px; height: 34px; overflow: hidden; border-radius: 8px"><source srcset="assets/brand/atlas-app-icon.webp" type="image/webp"><img loading="lazy" decoding="async" src="assets/brand/atlas-app-icon.png" alt="ATLAS identity app icon" width="160" height="160" style="display: block; width: 45px; max-width: none; height: auto; margin: -5.5px 0 0 -5.5px"></picture><span style="display: block; white-space: nowrap; text-align: left; font-size: 10px; line-height: 1.2; font-weight: 400">Download for<br><b style="font-size: 15px; font-weight: 600">Windows</b></span></a>
-</div></div>
+    <section class="block" id="privacy"><div class="wrap">
+      <p class="eyebrow">Privacy</p>
+      <h2>We don't track you. We don't sell you.</h2>
+      <p class="intro">Your internet presence belongs to you. ATLAS identity is built to protect your connection and give you control over your online identity, not to turn your browsing activity into a product.</p>
+      <div class="grid">
+        <div class="tile"><h3>An account only you hold</h3><p>It comes from a recovery phrase you write down when you sign up. Layer9i never has a copy.</p></div>
+        <div class="tile"><h3>No history of your sites</h3><p>Atlas keeps no record of the sites you visit or the apps you use.</p></div>
+        <div class="tile"><h3>Your account and your traffic stay apart</h3><p>The servers your connection passes through let you in with a pass, and keep no record of which account used which internet address.</p></div>
+        <div class="tile"><h3>Choices Layer9i can't read</h3><p>The current apps lock your rules on your own device before saving them. Layer9i stores only the locked copy.</p></div>
+      </div>
+      <p class="note">One step is still to come. Today Layer9i's sign-in system could work out which person a service's ID belongs to, and Layer9i's rule is to keep nothing that would let it. A planned change, reviewed by an outside expert before it ships, takes that ability away. <a class="text" href="https://atlasidentity.net/trust.html">Read exactly what Layer9i could and couldn't hand over</a>.</p>
+    </div></section>
 
-</div>
-<div class="hero-r" style="flex:0 1 400px; display:flex; flex-direction:column; align-items:stretch"><div class="stage" aria-label="ATLAS identity app screens">
-<img src="assets/home/phones-tilted-v3.webp" width="1052" height="932" loading="lazy" alt="ATLAS identity on iPhone: the Home screen showing Protected, with websites seeing you in New York, next to the Lens screen" style="display:block;width:100%;height:auto;filter:drop-shadow(0 26px 34px rgba(0,0,0,.5))">
-</div>
-<div style="display:flex; flex-wrap:nowrap; gap:10px; margin-top:14px; justify-content:center"><a href="https://identity.layer9i.com/subscribe" style="background: linear-gradient(100deg, #009A00, #009A00 55%, #009A00);color: #050A1C; font-weight: 600; font-size: 15px; text-decoration: none; padding: 13px 20px; border-radius: 999px; text-align:center; white-space:nowrap">Subscribe</a><a href="#get" style="border:1px solid #5A6690; color:#fff; font-weight:600; font-size:15px; text-decoration:none; padding:12px 20px; border-radius:999px; text-align:center; white-space:nowrap">Get the app</a></div>
-<p style="margin:10px 0 0; font-size:14px; color:#A9B4D6; text-align:center">US$7.99 a month in the United States. US prices. In-app subscription on iPhone, iPad and Mac arrives with the next app update.</p>
-</div>
-</div>
-</section>
+    <section class="block" id="network"><div class="wrap">
+      <p class="eyebrow">Our network</p>
+      <h2>Layer9i runs its own internet network.</h2>
+      <p class="intro">Layer9i holds its own internet addresses, registered in its own name. Subscribers choose the city they appear from, and sites see a Layer9i address in Toronto, New York, London and Amsterdam, with Montreal next. Atlas works over the internet connection you already have.</p>
+      <div class="grid">
+        <div class="tile"><h3>Registered</h3><p>Layer9i has its own network number and address blocks, listed in the public internet registry.</p></div>
+        <div class="tile"><h3>Published</h3><p>Layer9i publishes where its addresses are used, so services can place them correctly.</p></div>
+        <div class="tile"><h3>Looked after</h3><p>Layer9i's cities refuse addresses on a list of those known to be run by criminals or hijacked, and outgoing mail on the route most used for spam.</p></div>
+        <div class="tile"><h3>Reachable</h3><p>Website operators and other networks can reach Layer9i about its addresses at <a class="text" href="mailto:abuse@layer9i.com">abuse@layer9i.com</a>.</p></div>
+      </div>
 
-<section id="get" aria-label="Get the app" style="padding: 8px 0 56px; margin-top: 0">
-<div class="wrap" style="text-align: center">
+      <h3 style="margin:36px 0 12px">Network record, for operators and registries</h3>
+      <div class="scroll"><table>
+        <tr><th scope="row">Operator</th><td>Layer9i, Inc.</td></tr>
+        <tr><th scope="row">Network number</th><td>AS403034</td></tr>
+        <tr><th scope="row">Address blocks</th><td>204.68.238.0/24 and 2602:f2be::/40</td></tr>
+        <tr><th scope="row">Route authorisation</th><td>Valid route origin authorisation</td></tr>
+        <tr><th scope="row">Service</th><td>Managed internet access for signed-in subscribers over encrypted connections</td></tr>
+        <tr><th scope="row">Addresses</th><td>May be shared and may change. The location given to an address block does not state where a subscriber physically is</td></tr>
+        <tr><th scope="row">Location file</th><td><a class="text" href="https://layer9i.com/geofeed.csv">layer9i.com/geofeed.csv</a></td></tr>
+        <tr><th scope="row">Abuse and network contact</th><td><a class="text" href="mailto:abuse@layer9i.com">abuse@layer9i.com</a></td></tr>
+      </table></div>
+    </div></section>
 
-<p style="margin: 14px 0 0; font-size: 14px; color: #8A96BF"><span class="ai"><b>ATLAS</b> <i>identity</i></span> Edge products for Travel and Home will be coming soon.</p>
-<p style="margin: 18px 0 0; font-size: 12px; color: #8A96BF">Google Play and the Google Play logo are trademarks of Google LLC. App Store is a service mark of Apple Inc.</p>
-</div>
-</section>
+    <section class="block"><div class="wrap">
+      <div class="product">
+        <picture><source srcset="assets/brand/atlas-identity-logo.webp" type="image/webp"><img loading="lazy" decoding="async" src="assets/brand/atlas-identity-logo.png" alt="ATLAS identity" width="1569" height="657" style="height:84px;width:auto"></picture>
+        <div>
+          <h3>Our product: ATLAS identity</h3>
+          <p>On iPhone, iPad, Mac, Android and Windows. Available now, ahead of public launch. See how it works, plans and prices.</p>
+        </div>
+        <a class="btn" href="https://atlasidentity.net/">Visit atlasidentity.net</a>
+      </div>
+    </div></section>
 
+    <section class="block" id="company"><div class="wrap">
+      <p class="eyebrow">Company</p>
+      <h2>About Layer9i</h2>
+      <p class="intro">Layer9i, Inc. is a Delaware corporation. It built the Identity Routing Fabric, makes ATLAS identity and operates the network behind it. Atlas gives individuals greater flexibility and control over how different parts of their digital lives connect to the internet.</p>
+      <p class="intro" style="margin:0">Write to <a class="text" href="mailto:info@layer9i.com">info@layer9i.com</a>.</p>
+    </div></section>
+  </main>
 
-
-<section id="use" aria-labelledby="use-h" style="padding: 40px 0 100px">
-<div class="wrap">
-<h2 id="use-h" style="margin:0; text-align:center; font-size:clamp(34px,4.6vw,56px); line-height:1.08; font-weight:300; letter-spacing:-.02em">What you can do with <span style="font-weight:700">ATLAS identity.</span></h2>
-<div style="display:flex; gap:56px; align-items:center; justify-content:center; flex-wrap:wrap; margin-top:88px; flex-direction:row">
-<img class="row" loading="lazy" width="537" height="1134" src="assets/home/row-home.webp" alt="ATLAS identity Home screen showing Protected, with websites seeing you in New York">
-<div style="flex:1 1 360px; max-width:520px"><h3 style="margin:0; font-size:40px; line-height:1.1; font-weight:700; letter-spacing:-.02em; color:#009A00">Travel</h3><p style="margin:10px 0 0; font-size:26px; line-height:1.2; font-weight:600; letter-spacing:-.01em; color:#fff">Away from home, still you.</p><p style="margin:14px 0 0; font-size:18px; line-height:1.55; color:#C9D3F2">Choose the location you appear from, so the sites you use see you from your usual place. The home screen tells you when you are protected and where you appear.</p></div>
-</div>
-<div style="display:flex; gap:56px; align-items:center; justify-content:center; flex-wrap:wrap; margin-top:88px; flex-direction:row-reverse">
-<img class="row" loading="lazy" width="537" height="1134" src="assets/home/row-lens.webp" alt="ATLAS identity Lens screen, a city for each persona">
-<div style="flex:1 1 360px; max-width:520px"><h3 style="margin:0; font-size:40px; line-height:1.1; font-weight:700; letter-spacing:-.02em; color:#009A00">Work and personal</h3><p style="margin:10px 0 0; font-size:26px; line-height:1.2; font-weight:600; letter-spacing:-.01em; color:#fff">Keep them apart.</p><p style="margin:14px 0 0; font-size:18px; line-height:1.55; color:#C9D3F2">A Business persona and a Personal persona, each with its own location. In Lens, send Personal through New York, Work through the Netherlands, and everything else through Toronto. Only the sites you list move; the rest stays on your normal connection.</p></div>
-</div>
-<div style="display:flex; gap:56px; align-items:center; justify-content:center; flex-wrap:wrap; margin-top:88px; flex-direction:row">
-<img class="row" loading="lazy" width="537" height="1134" src="assets/home/row-devices.webp" alt="ATLAS identity Devices screen listing your phones and computers, Atlas-Home and Atlas-Travel">
-<div style="flex:1 1 360px; max-width:520px"><h3 style="margin:0; font-size:40px; line-height:1.1; font-weight:700; letter-spacing:-.02em; color:#009A00">One account</h3><p style="margin:10px 0 0; font-size:26px; line-height:1.2; font-weight:600; letter-spacing:-.01em; color:#fff">Your whole family.</p><p style="margin:14px 0 0; font-size:18px; line-height:1.55; color:#C9D3F2">Add a phone, a tablet or a laptop in a minute. Individual covers 2 devices. Family covers 5.</p></div>
-</div>
-<div style="display:flex; gap:56px; align-items:center; justify-content:center; flex-wrap:wrap; margin-top:88px; flex-direction:row-reverse">
-<img class="row" loading="lazy" width="537" height="1134" src="assets/home/row-advanced.webp" alt="ATLAS identity Advanced screen: cleaning what you visit, tools and help">
-<div style="flex:1 1 360px; max-width:520px"><h3 style="margin:0; font-size:40px; line-height:1.1; font-weight:700; letter-spacing:-.02em; color:#009A00">Clean DNS</h3><p style="margin:10px 0 0; font-size:26px; line-height:1.2; font-weight:600; letter-spacing:-.01em; color:#fff">Cleaner, and private by default.</p><p style="margin:14px 0 0; font-size:18px; line-height:1.55; color:#C9D3F2">We clean your DNS and keep no record of your lookups. Ad and tracker cleaning is in the app today.</p></div>
-</div>
-<div class="g3" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:32px; margin-top:96px">
-<div style="border-top:2px solid #009A00; padding-top:16px"><h3 style="margin:0; font-size:28px; line-height:1.15; font-weight:700; letter-spacing:-.01em; color:#009A00">A way out</h3><p style="margin:8px 0 0; font-size:19px; font-weight:600; color:#fff">Never stuck.</p><p style="margin:8px 0 0; font-size:16px; line-height:1.5; color:#C9D3F2">If Atlas cannot connect, it puts you back on the normal internet and tells you.</p></div>
-<div style="border-top:2px solid #009A00; padding-top:16px"><h3 style="margin:0; font-size:28px; line-height:1.15; font-weight:700; letter-spacing:-.01em; color:#009A00">Our own network</h3><p style="margin:8px 0 0; font-size:19px; font-weight:600; color:#fff">Sites see a network that answers for itself.</p><p style="margin:8px 0 0; font-size:16px; line-height:1.5; color:#C9D3F2">Layer9i is a registered network operator with its own addresses, in use in Toronto, New York, London and Amsterdam, with Montreal next.</p></div>
-<div style="border-top:2px solid #009A00; padding-top:16px"><h3 style="margin:0; font-size:28px; line-height:1.15; font-weight:700; letter-spacing:-.01em; color:#009A00">Coming next</h3><p style="margin:8px 0 0; font-size:19px; font-weight:600; color:#fff">The home unit.</p><p style="margin:8px 0 0; font-size:16px; line-height:1.5; color:#C9D3F2">Plug one in at home and the devices that cannot run an app come with you.</p></div>
-</div>
-</div>
-</section>
-
-<section id="how" aria-labelledby="how-h" style="padding: 0 0 100px">
-<div class="wrap">
-<h2 id="how-h" style="margin:0; text-align:center; font-size:clamp(30px,4vw,48px); font-weight:300; letter-spacing:-.02em">Up and running <span style="font-weight:700">in three steps.</span></h2>
-<div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:32px; margin-top:48px">
-<div style="border-top:2px solid #009A00; padding-top:16px"><h3 style="margin:0; font-size:28px; line-height:1.15; font-weight:700; letter-spacing:-.01em; color:#009A00">1</h3><p style="margin:8px 0 0; font-size:19px; font-weight:600; color:#fff">Get the app and sign in.</p><p style="margin:8px 0 0; font-size:16px; line-height:1.5; color:#C9D3F2">Free to download. Subscribe when you are ready.</p></div>
-<div style="border-top:2px solid #009A00; padding-top:16px"><h3 style="margin:0; font-size:28px; line-height:1.15; font-weight:700; letter-spacing:-.01em; color:#009A00">2</h3><p style="margin:8px 0 0; font-size:19px; font-weight:600; color:#fff">Choose your locations.</p><p style="margin:8px 0 0; font-size:16px; line-height:1.5; color:#C9D3F2">Set a default location, then a location for each persona.</p></div>
-<div style="border-top:2px solid #009A00; padding-top:16px"><h3 style="margin:0; font-size:28px; line-height:1.15; font-weight:700; letter-spacing:-.01em; color:#009A00">3</h3><p style="margin:8px 0 0; font-size:19px; font-weight:600; color:#fff">Add your sites.</p><p style="margin:8px 0 0; font-size:16px; line-height:1.5; color:#C9D3F2">Tell Lens which sites go on which path. Add or change them any time. Protected shows on the home screen.</p></div>
-</div>
-<p style="margin:48px 0 0; text-align:center; font-size:17px; color:#C9D3F2">Curious how it works underneath? <a href="#story" style="color:#009A00; font-weight:600; text-decoration:none">Read how the Identity Routing Fabric carries you &rarr;</a></p>
-</div>
-</section>
-<section id="pricing" aria-labelledby="pricing-h" style="padding: 40px 0 0">
-<div class="wrap" style="text-align: center">
-<h2 id="pricing-h" class="h2" style="margin: 0 0 16px; font-size: 44px; font-weight: 300; letter-spacing: -0.02em">Simple plans. <span style="font-weight: 600">Clear pricing.</span></h2>
-<p style="margin: 0 auto; max-width: 620px; font-size: 18px; line-height: 1.6; color: #C9D3F2">Choose the plan that fits your devices. Monthly or annual billing.</p>
-<h3 style="margin: 40px 0 0; font-size: 24px; font-weight: 600; color: #FFFFFF">In the United States</h3>
-<p style="margin: 8px 0 0; font-size: 16px; color: #C9D3F2">Subscribe on the web. Subscribing in the app arrives with the next app update. US dollar prices.</p>
-<p style="margin: 32px 0 0; font-size: 22px; font-weight: 600">Individual plan <span style="font-weight: 300; color: #C9D3F2">2 devices</span></p>
-<div style="display: flex; gap: 24px; justify-content: center; flex-wrap: wrap; margin: 20px 0 0">
-<div style="flex: 0 1 260px; border-top: 2px solid #009A00; padding-top: 18px"><div style="font-size: 44px; font-weight: 300">$7.99</div><div style="font-size: 17px; color: #C9D3F2">a month</div></div>
-<div style="flex: 0 1 260px; border-top: 2px solid #009A00; padding-top: 18px"><div style="font-size: 44px; font-weight: 300">$69.99</div><div style="font-size: 17px; color: #C9D3F2">a year</div></div>
-</div>
-<p style="margin: 44px 0 0; font-size: 22px; font-weight: 600">Family plan <span style="font-weight: 300; color: #C9D3F2">up to 5 devices</span></p>
-<div style="display: flex; gap: 24px; justify-content: center; flex-wrap: wrap; margin: 20px 0 0">
-<div style="flex: 0 1 260px; border-top: 2px solid #009A00; padding-top: 18px"><div style="font-size: 44px; font-weight: 300">$11.99</div><div style="font-size: 17px; color: #C9D3F2">a month</div></div>
-<div style="flex: 0 1 260px; border-top: 2px solid #009A00; padding-top: 18px"><div style="font-size: 44px; font-weight: 300">$129.99</div><div style="font-size: 17px; color: #C9D3F2">a year</div></div>
-</div>
-<p style="margin: 28px auto 0; max-width: 700px; text-align: justify; text-align-last: center; font-size: 16px; line-height: 1.6; color: #C9D3F2">Launch offer on web subscriptions, for a limited time: pay for your first month and get your second month free with any monthly plan.</p>
-<h3 style="margin: 40px 0 0; font-size: 24px; font-weight: 600; color: #FFFFFF">Outside the United States</h3>
-<p style="margin: 8px auto 0; max-width: 700px; font-size: 16px; line-height: 1.6; color: #C9D3F2"><b style="color:#FFFFFF">iPhone, iPad and Mac:</b> subscribing in the ATLAS identity app, priced in your currency, arrives with the next app update. Until then, subscribe on the web, billed in US dollars.<br><b style="color:#FFFFFF">Android and Windows:</b> subscribe on the web, billed in US dollars.</p>
-<div style="display: flex; gap: 16px; justify-content: center; align-items: center; flex-wrap: wrap; margin-top: 28px"><a href="https://identity.layer9i.com/subscribe" style="background: linear-gradient(100deg, #009A00, #009A00 55%, #009A00);color: #050A1C; font-weight: 600; font-size: 15px; text-decoration: none; padding: 11px 22px; border-radius: 999px">Subscribe</a><a href="#join" style="background: linear-gradient(100deg, #009A00, #009A00 55%, #009A00);color: #050A1C; font-weight: 600; font-size: 15px; text-decoration: none; padding: 11px 22px; border-radius: 999px">Get the app</a></div>
-</div>
-</section>
-<section aria-label="Under the hood" style="padding: 40px 0 24px"><div class="wrap" style="text-align:center"><p style="margin:0; font-size:12px; letter-spacing:.16em; text-transform:uppercase; color:#009A00; font-weight:600">If you want to know how it works</p><h2 style="margin:12px 0 0; font-size:clamp(28px,3.6vw,44px); font-weight:300; letter-spacing:-.02em">Under the hood, <span style="font-weight:700">the Identity Routing Fabric.</span></h2></div></section>
-<div class="wrap" style="text-align:center; padding:8px 0 72px"><button type="button" id="morebtn" aria-expanded="false" aria-controls="more">Read more</button></div>
-<div id="more" hidden>
-<section id="story" aria-label="How ATLAS identity works" style="padding: 0 0 40px">
-<div class="wrap" style="display: flex; flex-direction: column; gap: 96px">
-<figure style="margin: 0">
-<div id="identity-first" style="position: relative"><picture style="display: block"><source srcset="assets/home/identity-v3.webp" type="image/webp"><img loading="lazy" decoding="async" width="1280" height="612" src="assets/home/identity-v3.jpg" alt="Identity first. A person at the centre, with their phone, laptop, car and home connected around them." style="display: block; width: 100%; height: auto; border-radius: 24px"></picture>
-<div style="position: absolute; left: 4%; top: 8.5%; pointer-events: none"><p style="margin: 0; color: #FFFFFF; font-size: clamp(16px, 3.7vw, 50px); font-weight: 300; letter-spacing: 0.1em; line-height: 1.15; text-transform: uppercase">Identity first</p>
-<p style="margin: 0.6em 0 0; color: #8DB9DA; font-size: clamp(9px, 1.38vw, 20px); font-weight: 400; letter-spacing: 0.1em; line-height: 1.3">ATLAS identity starts with the person.</p></div></div>
-<figcaption class="cap" style="margin: 28px 0 0; font-size: 26px; line-height: 1.4; font-weight: 400; color: #C9D3F2; max-width: 40ch">Create separate personas for different parts of your online life &mdash; personal, business, shopping or more.<br><br><span style="color: #FFFFFF; font-weight: 600">Each persona can have its own settings and geographic endpoints, giving you independent control over how each one connects.</span></figcaption>
-</figure>
-<figure style="margin: 0">
-<picture style="display: block"><source srcset="assets/home/changed-v5.webp" type="image/webp"><img loading="lazy" decoding="async" width="1280" height="612" src="assets/home/changed-v5.jpg" alt="Your connection changed, your presence didn't. A woman walks from home Wi-Fi onto the street as her connection passes through protected checkpoints." style="display: block; width: 100%; height: auto; border-radius: 24px"></picture>
-<figcaption class="cap" style="margin: 28px 0 0; font-size: 26px; line-height: 1.4; font-weight: 400; color: #C9D3F2; max-width: 40ch">Choose different geographic endpoints for your personas.<br><span style="color: #FFFFFF; font-weight: 600">Change where one persona connects without affecting the settings or endpoints of your others.</span></figcaption>
-</figure>
-</div>
-</section>
-
-<section aria-label="Within the fabric of ATLAS identity" style="padding: 0 0 140px">
-<div class="wrap">
-<div style="border-top: 1px solid #1E2848; padding-top: 56px"><p style="margin: 0 0 28px; white-space: nowrap; font-size: clamp(18px, 4.2vw, 52px); line-height: 1.08; font-weight: 300; letter-spacing: -0.02em; color: #009A00">Separate personas. One connected fabric.</p></div>
-<div class="split">
-<picture style="display: block"><source srcset="assets/home/working-v3.webp" type="image/webp"><img loading="lazy" decoding="async" width="1280" height="612" src="assets/home/working-v3.jpg" alt="ATLAS identity on a phone, a computer and a laptop: the phone shows Connected in New York, the computer a map of the cities Atlas appears from." style="display: block; width: 100%; height: auto; border-radius: 20px"></picture>
-<div>
-<p style="margin: 18px 0 0; font-size: 32px; line-height: 1.3; font-weight: 300"><span class="ai"><b>ATLAS</b> <i>identity</i></span> keeps your personas separate, so your business and personal internet activities follow their own configured pathways.<br><br><span style="font-weight: 600">Those rules are applied on your device, before your traffic enters the Identity Routing Fabric.</span></p>
-</div>
-</div>
-</div>
-</section>
-
-<section id="real" aria-labelledby="real-h" style="padding: 0 0 140px">
-<div class="wrap">
-<h2 id="real-h" class="h2" style="margin: 0; text-align: center; font-size: 52px; line-height: 1.08; font-weight: 300; letter-spacing: -0.02em">Built. Live. <span style="font-weight: 600">Tested. Validated.</span></h2>
-<div class="pledges" style="margin-top: 64px; grid-template-columns: repeat(4, minmax(0, 1fr))">
-<div style="border-top: 2px solid #009A00; padding-top: 22px">
-<p style="margin: 0; font-size: 26px; line-height: 1.25; font-weight: 600"><span style="font-size: 40px; font-weight: 300; line-height: 1">4</span> platforms</p>
-<p style="margin: 10px 0 0; font-size: 16px; line-height: 1.55; color: #C9D3F2">iPhone and iPad, Mac, Android and Windows. One identity across all of them.</p>
-</div>
-<div style="border-top: 2px solid #009A00; padding-top: 22px">
-<p style="margin: 0; font-size: 26px; line-height: 1.25; font-weight: 600"><span style="font-size: 40px; font-weight: 300; line-height: 1">5</span> cities</p>
-<p style="margin: 10px 0 0; font-size: 16px; line-height: 1.55; color: #C9D3F2">Toronto, Montreal, New York, London and Amsterdam, with more on the way.</p>
-</div>
-<div style="border-top: 2px solid #009A00; padding-top: 22px">
-<p style="margin: 0; font-size: 26px; line-height: 1.25; font-weight: 600"><span style="font-size: 40px; font-weight: 300; line-height: 1">1</span> network of our own</p>
-<p style="margin: 10px 0 0; font-size: 16px; line-height: 1.55; color: #C9D3F2">Layer9i has its own registered internet addresses, secured end to end, so sites see a network that answers for itself.</p>
-</div>
-<div style="border-top: 2px solid #009A00; padding-top: 22px">
-<p style="margin: 0; font-size: 26px; line-height: 1.25; font-weight: 600"><span style="font-size: 40px; font-weight: 300; line-height: 1">7 of 7</span> security issues fixed</p>
-<p style="margin: 10px 0 0; font-size: 16px; line-height: 1.55; color: #C9D3F2">We tested every server and proved accounts can&#8217;t reach each other. <a href="atlas/investors/security/" style="color: #009A00">Read the review</a>.</p>
-</div>
-</div>
-</div>
-</section>
-
-<section id="privacy" aria-labelledby="privacy-h" style="padding: 128px 0; background: #FFFFFF; color: #0A1028">
-<div class="wrap">
-<div style="max-width: 900px; margin: 0 auto; text-align: center">
-<picture style="display: block"><source srcset="assets/brand/layer9i-logo-light-bg.webp" type="image/webp"><img loading="lazy" decoding="async" src="assets/brand/layer9i-logo-light-bg.png" alt="Layer9i" width="900" height="260" style="display: block; margin: 0 auto; height: 60px; width: auto"></picture>
-<p style="margin: 24px 0 0; font-size: 15px; font-weight: 600; letter-spacing: 0.22em; color: #009A00">The Layer9i commitment</p>
-<h2 id="privacy-h" class="h1" style="margin: 20px 0 0; font-size: 68px; line-height: 1.05; font-weight: 300; letter-spacing: -0.025em">We don't track you. <span style="font-weight: 600">We don't sell you.</span></h2>
-<p style="margin: 28px auto 0; font-size: 21px; line-height: 1.6; color: #3A4466; max-width: 46ch">Your internet presence belongs to you.<br><br><span class="ai"><b>ATLAS</b> <i>identity</i></span> is built to protect your connection and give you control over your online identity &mdash; not to turn your browsing activity into a product.</p>
-</div>
-<figure style="margin: 64px auto 0; max-width: 480px; text-align: center">
-<svg class="identity-map" style="display: block; width: 100%; height: auto; overflow: visible" viewBox="0 0 480 430" role="img" aria-labelledby="identity-map-title">
-        <title id="identity-map-title">You hold one identity. Each service you use sees its own separate ID, reached through a location you choose: your Personal persona through Toronto, your Business persona through New York, shopping through London, government through Montreal and streaming through Amsterdam.</title>
-        <circle class="map-ring" fill="none" stroke="#D5F5DE" cx="240" cy="212" r="168"/>
-        <line class="map-link" stroke="#009A00" stroke-width="1.5" x1="240" y1="212" x2="141" y2="76"/>
-        <line class="map-link" stroke="#009A00" stroke-width="1.5" x1="240" y1="212" x2="339" y2="76"/>
-        <line class="map-link" stroke="#009A00" stroke-width="1.5" x1="240" y1="212" x2="400" y2="264"/>
-        <line class="map-link" stroke="#009A00" stroke-width="1.5" x1="240" y1="212" x2="240" y2="380"/>
-        <line class="map-link" stroke="#009A00" stroke-width="1.5" x1="240" y1="212" x2="80" y2="264"/>
-        <g class="map-city" fill="#009A00" font-size="10.5" font-weight="700" text-anchor="middle"><rect fill="#E6FBEA" stroke="#C9F7D6" x="150" y="125" width="69" height="22" rx="11"/><text x="185" y="140">Toronto</text></g>
-        <g class="map-city" fill="#009A00" font-size="10.5" font-weight="700" text-anchor="middle"><rect fill="#E6FBEA" stroke="#C9F7D6" x="257" y="125" width="76" height="22" rx="11"/><text x="295" y="140">New York</text></g>
-        <g class="map-city" fill="#009A00" font-size="10.5" font-weight="700" text-anchor="middle"><rect fill="#E6FBEA" stroke="#C9F7D6" x="298" y="230" width="63" height="22" rx="11"/><text x="329" y="245">London</text></g>
-        <g class="map-city" fill="#009A00" font-size="10.5" font-weight="700" text-anchor="middle"><rect fill="#E6FBEA" stroke="#C9F7D6" x="202" y="295" width="76" height="22" rx="11"/><text x="240" y="310">Montreal</text></g>
-        <g class="map-city" fill="#009A00" font-size="10.5" font-weight="700" text-anchor="middle"><rect fill="#E6FBEA" stroke="#C9F7D6" x="110" y="230" width="82" height="22" rx="11"/><text x="151" y="245">Amsterdam</text></g>
-        <g class="map-service" fill="#0A1028" font-size="12.5" font-weight="800" text-anchor="middle"><rect fill="#ffffff" stroke="#dce1ed" x="98" y="59" width="86" height="34" rx="17"/><text x="141" y="80">Personal</text></g>
-        <g class="map-service" fill="#0A1028" font-size="12.5" font-weight="800" text-anchor="middle"><rect fill="#ffffff" stroke="#dce1ed" x="296" y="59" width="85" height="34" rx="17"/><text x="339" y="80">Business</text></g>
-        <g class="map-service" fill="#0A1028" font-size="12.5" font-weight="800" text-anchor="middle"><rect fill="#ffffff" stroke="#dce1ed" x="357" y="247" width="85" height="34" rx="17"/><text x="400" y="268">Shopping</text></g>
-        <g class="map-service" fill="#0A1028" font-size="12.5" font-weight="800" text-anchor="middle"><rect fill="#ffffff" stroke="#dce1ed" x="190" y="363" width="100" height="34" rx="17"/><text x="240" y="384">Government</text></g>
-        <g class="map-service" fill="#0A1028" font-size="12.5" font-weight="800" text-anchor="middle"><rect fill="#ffffff" stroke="#dce1ed" x="34" y="247" width="93" height="34" rx="17"/><text x="80" y="268">Streaming</text></g>
-        <circle class="map-you-halo" fill="#E6FBEA" cx="240" cy="212" r="60"/><circle class="map-you" fill="#009A00" cx="240" cy="212" r="44"/>
-        <text class="map-you-label" fill="#ffffff" font-size="17" font-weight="900" text-anchor="middle" x="240" y="214">YOU</text><text class="map-you-key" fill="#ffffff" font-size="10" font-weight="700" text-anchor="middle" x="240" y="230">your identity</text>
-        </svg>
-<figcaption style="margin: 14px 0 0; font-size: 16px; line-height: 1.5; color: #3A4466">One identity, held only by you. Each service sees its own ID, through the location you choose.</figcaption>
-</figure>
-<div class="pledges" style="margin-top: 72px">
-<div style="border-top: 2px solid #009A00; padding-top: 22px">
-<p style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 600">We don&#8217;t track your traffic.</p>
-<p style="margin: 10px 0 0; font-size: 17px; line-height: 1.55; color: #3A4466">Atlas keeps no record of the sites you visit or the apps you use.</p>
-</div>
-<div style="border-top: 2px solid #009A00; padding-top: 22px">
-<p style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 600">We never sell your patterns.</p>
-<p style="margin: 10px 0 0; font-size: 17px; line-height: 1.55; color: #3A4466">Where you go online, when and how often is never sold, rented or shared. Not for advertising, not for anything.</p>
-</div>
-<div style="border-top: 2px solid #009A00; padding-top: 22px">
-<p style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 600">Your data stays with you.</p>
-<p style="margin: 10px 0 0; font-size: 17px; line-height: 1.55; color: #3A4466">Your key and your rules are locked on your own phone and computer. Atlas can&#8217;t read them.</p>
-</div>
-</div>
-<p style="margin: 56px 0 0; text-align: center"><a href="trust.html" style="color: #009A00; font-size: 18px; font-weight: 600; text-decoration: none; border-bottom: 2px solid #009A00; padding-bottom: 3px">Read our privacy commitment</a></p>
-</div>
-</section>
-
-
-
-<section id="join" aria-labelledby="join-h" style="padding: 80px 0 140px">
-<div class="wrap" style="text-align: center">
-<picture style="display: block"><source srcset="assets/brand/atlas-identity-logo.webp" type="image/webp"><img loading="lazy" decoding="async" src="assets/brand/atlas-identity-logo.png" alt="ATLAS identity" width="1569" height="657" style="display: block; margin: 0 auto; width: min(300px, 70vw); height: auto"></picture>
-<h2 id="join-h" class="h1" style="margin: 32px 0 0; font-size: 64px; font-weight: 300; letter-spacing: -0.02em">Be one of the first.</h2>
-<p style="margin: 32px 0 0; font-size: 20px; font-weight: 600; color: #FFFFFF">1. Download the app</p>
-<div class="dl-row" style="display: flex; gap: 20px; justify-content: center; align-items: center; flex-wrap: wrap; margin: 16px 0 0"><a href="https://apps.apple.com/us/app/atlas-identity/id6808464373" style="display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 0px; width: 200px; height: 60px; box-sizing: border-box; padding: 0 10px; border: 1px solid #FFFFFF; border-radius: 12px; background: #000000; color: #FFFFFF; text-decoration: none" target="_blank" rel="noopener noreferrer"><picture style="display: block; width: 52px; height: 52px; overflow: hidden; border-radius: 10px"><source srcset="assets/brand/atlas-app-icon.webp" type="image/webp"><img loading="lazy" decoding="async" src="assets/brand/atlas-app-icon.png" alt="ATLAS identity app icon" width="160" height="160" style="display: block; width: 68px; max-width: none; height: auto; margin: -8px 0 0 -8px"></picture><span style="display: block; white-space: nowrap; text-align: left; font-size: 12px; line-height: 1.2; font-weight: 400">Download on the<br><b style="font-size: 20px; font-weight: 600">App Store</b></span></a><a href="https://play.google.com/store/apps/details?id=com.layer9i.atlas" style="display: block; width: 200px; height: 60px; overflow: hidden; border-radius: 12px" target="_blank" rel="noopener noreferrer"><picture style="display: block"><source srcset="assets/brand/google-play-badge.webp" type="image/webp"><img loading="lazy" decoding="async" src="assets/brand/google-play-badge.png" alt="Get it on Google Play" width="646" height="250" style="display: block; width: 229px; max-width: none; height: auto; margin: -14px 0 0 -14px"></picture></a><a href="https://apps.apple.com/us/app/atlas-identity/id6808464373" style="display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 0px; width: 200px; height: 60px; box-sizing: border-box; padding: 0 10px; border: 1px solid #FFFFFF; border-radius: 12px; background: #000000; color: #FFFFFF; text-decoration: none" target="_blank" rel="noopener noreferrer"><picture style="display: block; width: 52px; height: 52px; overflow: hidden; border-radius: 10px"><source srcset="assets/brand/atlas-app-icon.webp" type="image/webp"><img loading="lazy" decoding="async" src="assets/brand/atlas-app-icon.png" alt="ATLAS identity app icon" width="160" height="160" style="display: block; width: 68px; max-width: none; height: auto; margin: -8px 0 0 -8px"></picture><span style="display: block; white-space: nowrap; text-align: left; font-size: 12px; line-height: 1.2; font-weight: 400">Download for<br><b style="font-size: 19px; font-weight: 600">Mac</b></span></a><a href="https://identity.layer9i.com/downloads.html" style="display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 0px; width: 200px; height: 60px; box-sizing: border-box; padding: 0 10px; border: 1px solid #FFFFFF; border-radius: 12px; background: #000000; color: #FFFFFF; text-decoration: none" target="_blank" rel="noopener noreferrer"><picture style="display: block; width: 52px; height: 52px; overflow: hidden; border-radius: 10px"><source srcset="assets/brand/atlas-app-icon.webp" type="image/webp"><img loading="lazy" decoding="async" src="assets/brand/atlas-app-icon.png" alt="ATLAS identity app icon" width="160" height="160" style="display: block; width: 68px; max-width: none; height: auto; margin: -8px 0 0 -8px"></picture><span style="display: block; white-space: nowrap; text-align: left; font-size: 12px; line-height: 1.2; font-weight: 400">Download for<br><b style="font-size: 19px; font-weight: 600">Windows</b></span></a></div>
-<p style="margin: 10px 0 0; font-size: 15px; color: #C9D3F2">Android: <a href="https://play.google.com/store/apps/details?id=com.layer9i.atlas" style="color: #FFFFFF" target="_blank" rel="noopener noreferrer">ATLAS identity on Google Play</a>. iPhone: <a href="https://apps.apple.com/us/app/atlas-identity/id6808464373" style="color: #FFFFFF" target="_blank" rel="noopener noreferrer">ATLAS identity on the App Store</a>.</p>
-<a href="https://identity.layer9i.com/get.html" style="display: inline-block; margin: 28px auto 0; height: 58px; line-height: 58px; padding: 0 34px; border-radius: 999px; background: linear-gradient(100deg, #009A00, #009A00 55%, #009A00);color: #050A1C; font-weight: 600; font-size: 17px; text-decoration: none">Get ATLAS identity</a>
-<p style="margin: 14px 0 0; font-size: 15px; color: #C9D3F2">iPhone, iPad, Mac and Windows: sign up with your email.</p>
-<p style="margin: 44px 0 0; font-size: 20px; font-weight: 600; color: #FFFFFF">2. Subscribe</p>
-<a href="https://identity.layer9i.com/subscribe" style="display: inline-block; margin: 14px auto 0; height: 58px; line-height: 58px; padding: 0 34px; border-radius: 999px; background: linear-gradient(100deg, #009A00, #009A00 55%, #009A00);color: #050A1C; font-weight: 600; font-size: 17px; text-decoration: none">Subscribe</a>
-<p style="margin: 14px auto 0; max-width: 56ch; font-size: 15px; line-height: 1.5; color: #C9D3F2"><b>United States:</b><br>Individual plan, up to 2 devices: US$7.99 a month or US$69.99 a year.<br>Family plan, up to 5 devices: US$11.99 a month or US$129.99 a year.<br><b>Outside the United States:</b> subscribe on the web in US dollars. Subscribing in the app on iPhone, iPad and Mac, priced in your currency, arrives with the next app update.<br><b>Launch offer on web subscriptions, for a limited time:</b> pay for your first month and get your second month free with any monthly plan.<br>Use the same email you sign up with in the app.</p></div>
-</section>
-
-</div>
 <footer class="site-foot" style="border-top: 1px solid #1E2848; background: #050A1C; font-family: 'Montserrat', system-ui, sans-serif">
-<div style="max-width: 1240px; margin: 0 auto; padding-left: clamp(16px, 3vw, 40px); padding-right: clamp(16px, 3vw, 40px); box-sizing: border-box; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px; padding-top: 32px; padding-bottom: 40px; font-size: 14px; color: #8E9AC2">
+<div style="max-width: 1240px; margin: 0 auto; padding: 32px clamp(16px, 3vw, 40px) 40px; box-sizing: border-box; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px; font-size: 14px; color: #8E9AC2">
 <span style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap"><picture style="display: block"><source srcset="assets/brand/atlas-identity-logo.webp" type="image/webp"><img loading="lazy" decoding="async" src="assets/brand/atlas-identity-logo.png" alt="ATLAS identity" width="1569" height="657" style="height: 44px; width: auto"></picture><span>is made by</span><picture style="display: block"><source srcset="assets/brand/layer9i-logo.webp" type="image/webp"><img loading="lazy" decoding="async" src="assets/brand/layer9i-logo.png" alt="Layer9i" width="900" height="260" style="height: 24px; width: auto"></picture></span>
-<nav aria-label="Footer" style="display: flex; gap: 24px; flex-wrap: wrap">
-<a href="news/" style="color: #C9D3F2; text-decoration: none">News</a>
-<a href="trust.html" style="color: #C9D3F2; text-decoration: none">Privacy</a>
-<a href="privacy.html" style="color: #C9D3F2; text-decoration: none">Privacy policy</a>
-<a href="terms.html" style="color: #C9D3F2; text-decoration: none">Terms</a>
+<nav aria-label="Footer" style="display: flex; gap: 12px 24px; flex-wrap: wrap">
+<a href="https://atlasidentity.net/news/" style="color: #C9D3F2; text-decoration: none">News</a>
+<a href="https://atlasidentity.net/trust.html" style="color: #C9D3F2; text-decoration: none">Privacy</a>
+<a href="https://atlasidentity.net/privacy.html" style="color: #C9D3F2; text-decoration: none">Privacy policy</a>
+<a href="https://atlasidentity.net/terms.html" style="color: #C9D3F2; text-decoration: none">Terms</a>
 <a href="atlas/pitch/" style="color: #C9D3F2; text-decoration: none">What Atlas is</a>
-<a href="atlas/how-it-works/" style="color: #C9D3F2; text-decoration: none">How it works</a>
-<a href="atlas/video/" style="color: #C9D3F2; text-decoration: none">Overview video</a>
+<a href="https://atlasidentity.net/atlas/how-it-works/" style="color: #C9D3F2; text-decoration: none">How it works</a>
+<a href="https://atlasidentity.net/atlas/video/" style="color: #C9D3F2; text-decoration: none">Overview video</a>
 <a href="atlas/investors/security/" style="color: #C9D3F2; text-decoration: none">Security</a>
 <a href="https://research.layer9i.com" style="color: #C9D3F2; text-decoration: none">Research</a>
 <a href="https://www.linkedin.com/company/layer9i/" rel="noopener" style="color: #C9D3F2; text-decoration: none">LinkedIn</a>
 </nav>
 </div>
 </footer>
-
-</div>
-<script>
-(function(){var D=[["Layer 1","Protect","Your connection is sealed, and your DNS is cleaned and kept private."],["Layer 2","Personas","Work, Personal and more, each with its own location."],["Layer 3","Paths","Choose which sites go where. Add or change them any time."]];
-var dr=document.getElementById("ldrawer"),sc=document.getElementById("lscrim"),tabs=[].slice.call(document.querySelectorAll(".ltab")),last=null;
-function open(i,t){document.getElementById("ld-k").textContent=D[i][0];document.getElementById("ld-h").textContent=D[i][1];document.getElementById("ld-t").textContent=D[i][2];
-tabs.forEach(function(x){x.setAttribute("aria-expanded",x===t?"true":"false")});last=t;document.body.classList.add("lopen");sc.hidden=false;requestAnimationFrame(function(){sc.classList.add("on");dr.classList.add("on")});dr.setAttribute("aria-hidden","false");document.getElementById("lclose").focus()}
-function close(){document.body.classList.remove("lopen");dr.classList.remove("on");sc.classList.remove("on");dr.setAttribute("aria-hidden","true");tabs.forEach(function(x){x.setAttribute("aria-expanded","false")});setTimeout(function(){sc.hidden=true},260);if(last)last.focus()}
-tabs.forEach(function(t){t.addEventListener("click",function(){var i=+t.dataset.i;if(dr.classList.contains("on")&&t.getAttribute("aria-expanded")==="true"){close()}else{open(i,t)}})});
-sc.addEventListener("click",close);document.getElementById("lclose").addEventListener("click",close);
-document.addEventListener("keydown",function(e){if(e.key==="Escape"&&dr.classList.contains("on"))close()});})();
-</script>
-<script>
-(function(){var m=document.getElementById("more"),b=document.getElementById("morebtn");
-function set(o){m.hidden=!o;b.setAttribute("aria-expanded",o?"true":"false");b.firstChild.nodeValue=o?"Show less":"Read more"}
-b.addEventListener("click",function(){var o=m.hidden;set(o);if(!o){var r=b.getBoundingClientRect();if(r.top<0)b.scrollIntoView({block:"center"})}});
-function go(id,e){var t=document.getElementById(id);if(t&&m.contains(t)&&m.hidden){if(e)e.preventDefault();set(true);t.scrollIntoView()}}
-document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href*='#']");if(!a)return;var h=a.getAttribute("href");var p=h.split("#");if(p[0]!==""&&p[0]!=="index.html")return;go(p[1],e)});
-if(location.hash)go(location.hash.slice(1));})();
-</script>
 </body>
 </html>
