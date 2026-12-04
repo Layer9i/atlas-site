@@ -4,54 +4,8 @@
     <image:image><image:loc>https://layer9i.com/assets/brand/layer9i-logo.png</image:loc></image:image>
     <image:image><image:loc>https://layer9i.com/assets/brand/atlas-identity-logo.png</image:loc></image:image>
   </url>
-  <url><loc>https://layer9i.com/privacy.html</loc><lastmod>2026-12-03</lastmod>
-    <image:image><image:loc>https://layer9i.com/assets/brand/layer9i-logo.png</image:loc></image:image>
-    <image:image><image:loc>https://layer9i.com/assets/brand/atlas-identity-logo.png</image:loc></image:image>
-  </url>
-  <url><loc>https://layer9i.com/terms.html</loc><lastmod>2026-12-03</lastmod>
-    <image:image><image:loc>https://layer9i.com/assets/brand/layer9i-logo.png</image:loc></image:image>
-    <image:image><image:loc>https://layer9i.com/assets/brand/atlas-identity-logo.png</image:loc></image:image>
-  </url>
-  <url><loc>https://layer9i.com/trust.html</loc><lastmod>2026-12-03</lastmod>
-    <image:image><image:loc>https://layer9i.com/assets/brand/layer9i-logo.png</image:loc></image:image>
-    <image:image><image:loc>https://layer9i.com/assets/brand/atlas-identity-logo.png</image:loc></image:image>
-  </url>
-  <url><loc>https://layer9i.com/news/</loc><lastmod>2026-12-03</lastmod>
-    <image:image><image:loc>https://layer9i.com/assets/brand/layer9i-logo.png</image:loc></image:image>
-    <image:image><image:loc>https://layer9i.com/assets/brand/atlas-identity-logo.png</image:loc></image:image>
-  </url>
-  <url><loc>https://layer9i.com/atlas/how-it-works/</loc><lastmod>2026-12-03</lastmod>
-    <image:image><image:loc>https://layer9i.com/assets/brand/layer9i-logo.png</image:loc></image:image>
-    <image:image><image:loc>https://layer9i.com/assets/app/home.png</image:loc></image:image>
-    <image:image><image:loc>https://layer9i.com/assets/app/paths.png</image:loc></image:image>
-    <image:image><image:loc>https://layer9i.com/assets/app/devices.png</image:loc></image:image>
-    <image:image><image:loc>https://layer9i.com/assets/app/advanced.png</image:loc></image:image>
-    <image:image><image:loc>https://layer9i.com/assets/brand/atlas-identity-logo.png</image:loc></image:image>
-  </url>
   <url><loc>https://layer9i.com/atlas/pitch/</loc><lastmod>2026-12-03</lastmod>
     <image:image><image:loc>https://layer9i.com/assets/brand/layer9i-logo.png</image:loc></image:image>
-    <image:image><image:loc>https://layer9i.com/assets/brand/atlas-identity-logo.png</image:loc></image:image>
-  </url>
-  <url><loc>https://layer9i.com/atlas/video/</loc><lastmod>2026-12-03</lastmod>
-    <image:image><image:loc>https://layer9i.com/assets/brand/layer9i-logo.png</image:loc></image:image>
-    <image:image><image:loc>https://layer9i.com/assets/brand/atlas-identity-logo.png</image:loc></image:image>
-    <video:video>
-      <video:thumbnail_loc>https://layer9i.com/assets/video/atlas-identity-overview-poster.jpg</video:thumbnail_loc>
-      <video:title>ATLAS identity overview</video:title>
-      <video:description>A three-minute overview of ATLAS identity: one identity you hold, that follows you across every device, and that sites can trust.</video:description>
-      <video:content_loc>https://layer9i.com/assets/video/atlas-identity-overview.mp4</video:content_loc>
-      <video:duration>194</video:duration>
-      <video:publication_date>2026-09-17</video:publication_date>
-    </video:video>
-  </url>
-  <url><loc>https://layer9i.com/news/identity-routing-fabric/</loc><lastmod>2026-12-03</lastmod>
-    <image:image><image:loc>https://layer9i.com/assets/brand/layer9i-logo.png</image:loc></image:image>
-    <image:image><image:loc>https://layer9i.com/assets/home/lens.jpg</image:loc></image:image>
-    <image:image><image:loc>https://layer9i.com/assets/brand/atlas-identity-logo.png</image:loc></image:image>
-  </url>
-  <url><loc>https://layer9i.com/news/new-look/</loc><lastmod>2026-12-03</lastmod>
-    <image:image><image:loc>https://layer9i.com/assets/brand/layer9i-logo.png</image:loc></image:image>
-    <image:image><image:loc>https://layer9i.com/assets/brand/atlas-logo-light-bg.png</image:loc></image:image>
     <image:image><image:loc>https://layer9i.com/assets/brand/atlas-identity-logo.png</image:loc></image:image>
   </url>
 </urlset>
