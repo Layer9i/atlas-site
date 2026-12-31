@@ -5,15 +5,15 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <!-- Owner, 2026-10-05: shared with investors by link, kept out of search. Not in sitemap.xml. -->
   <meta name="robots" content="noindex, nofollow, noarchive">
-  <meta name="description" content="Atlas security review, 4–5 October 2026: what was checked, what was found, what was fixed, and how it was proven.">
+  <meta name="description" content="ATLAS identity security review, 4–5 October 2026: what was checked, what was found, what was fixed, and how it was proven.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Layer9i">
   <meta property="og:url" content="https://layer9i.com/atlas/investors/security/">
-  <meta property="og:title" content="Security review — Atlas | Layer9i">
+  <meta property="og:title" content="Security review — ATLAS identity | Layer9i">
   <meta property="og:description" content="What we checked, what we found, what we fixed, and how we proved it.">
   <meta property="og:image" content="https://layer9i.com/assets/brand/atlas-share.png">
   <meta name="twitter:card" content="summary_large_image">
-  <title>Security review — Atlas | Layer9i</title>
+  <title>Security review — ATLAS identity | Layer9i</title>
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" type="image/png" href="/favicon-32.png" sizes="32x32">
   <link rel="icon" type="image/png" href="/favicon-192.png" sizes="192x192">
@@ -69,8 +69,8 @@
       <span>Review carried out 4–5 October 2026</span>
       <span>Published 5 October 2026</span>
     </div>
-    <h1 class="paper-title">Atlas security review</h1>
-    <p class="paper-deck">We checked every Atlas server from the outside, reviewed the identity engine's code, scanned the full history of our source code for leaked secrets, and proved account isolation on the live network. This is everything we found and what we did about it.</p>
+    <h1 class="paper-title">ATLAS identity security review</h1>
+    <p class="paper-deck">We checked every ATLAS identity server from the outside, reviewed the identity engine's code, scanned the full history of our source code for leaked secrets, and proved account isolation on the live network. This is everything we found and what we did about it.</p>
   </div>
 </section>
 
@@ -112,8 +112,8 @@
       <li><time>4 Oct, late evening</time><strong>Source code scanned for secrets</strong><p>All 1,739 commits checked. Nothing live found, and the scanner now runs on every change.</p></li>
       <li><time>4 Oct, late evening</time><strong>Control server reviewed</strong><p>Access rules, join keys and internal services all passed. Administrator login switched to keys only.</p></li>
       <li><time>5 Oct, after midnight</time><strong>Every port on every server scanned</strong><p>IPv4 and IPv6. Only the services each server needs answer. The city exits switched to keys-only login.</p></li>
-      <li><time>5 Oct, morning</time><strong>Identity engine code fixed and live</strong><p>All four code review findings fixed, with 31 new tests. Security headers added to every Atlas web address.</p></li>
-      <li><time>5 Oct, afternoon</time><strong>Administrator login taken off the internet</strong><p>Now reachable only through Atlas's own private network.</p></li>
+      <li><time>5 Oct, morning</time><strong>Identity engine code fixed and live</strong><p>All four code review findings fixed, with 31 new tests. Security headers added to every ATLAS identity web address.</p></li>
+      <li><time>5 Oct, afternoon</time><strong>Administrator login taken off the internet</strong><p>Now reachable only through ATLAS identity's own private network.</p></li>
       <li><time>5 Oct, afternoon</time><strong>Account isolation proven live</strong><p>Two test accounts on the real network couldn't reach each other, our servers or a subscriber's device.</p></li>
       <li><time>5 Oct, afternoon</time><strong>Final follow-up fix</strong><p>One rare address format now refused. Nothing left open.</p></li>
     </ol>
@@ -125,7 +125,7 @@
       <tr><td>Common UDP services</td><td>Scan of the 100 most-used UDP ports</td><td>All 5 city exits</td></tr>
       <tr><td>Administrator login</td><td>Which sign-in methods each server accepts, and from where</td><td>All 6 servers</td></tr>
       <tr><td>Public DNS</td><td>Whether the control server answers DNS from the internet</td><td>Control server, IPv4 and IPv6</td></tr>
-      <tr><td>What servers reveal about themselves</td><td>Software labels in replies, published API maps, security headers</td><td>Every public Atlas web address</td></tr>
+      <tr><td>What servers reveal about themselves</td><td>Software labels in replies, published API maps, security headers</td><td>Every public ATLAS identity web address</td></tr>
       <tr><td>Private network access rules</td><td>Review of the access policy and every join key ever issued</td><td>Control server</td></tr>
       <tr><td>Account isolation</td><td>Two throwaway test accounts on the live network, each trying to reach everything else</td><td>Live network</td></tr>
       <tr><td>Identity engine code</td><td>AI-assisted security review of the code, each finding checked by hand</td><td>Identity engine (accounts, devices, network access)</td></tr>
@@ -137,8 +137,8 @@
       <tr><th>Severity</th><th>What we found</th><th>What we did</th><th>Status</th></tr>
       <tr>
         <td>High</td>
-        <td>When setting up home access for an edge unit, the identity engine accepted any network range, not just a home one. An account could have named a range belonging to Atlas or to someone else.</td>
-        <td>Only private home-sized ranges are accepted now. Atlas's own ranges are refused, one account per range, and only for an account that has its own edge unit. 31 new tests.</td>
+        <td>When setting up home access for an edge unit, the identity engine accepted any network range, not just a home one. An account could have named a range belonging to ATLAS identity or to someone else.</td>
+        <td>Only private home-sized ranges are accepted now. ATLAS identity's own ranges are refused, one account per range, and only for an account that has its own edge unit. 31 new tests.</td>
         <td><span class="tag tag-fixed">Fixed, live 5 Oct</span></td>
       </tr>
       <tr>
@@ -168,13 +168,13 @@
       <tr>
         <td>Medium</td>
         <td>Administrator login accepted passwords on five of six servers, so anyone could keep guessing. The control server logged 15,391 failed attempts, ordinary internet background noise. None succeeded.</td>
-        <td>All six servers now accept only cryptographic keys, and new servers are built that way. Then we went further: administrator login is no longer reachable from the public internet at all, only through Atlas's own private network.</td>
+        <td>All six servers now accept only cryptographic keys, and new servers are built that way. Then we went further: administrator login is no longer reachable from the public internet at all, only through ATLAS identity's own private network.</td>
         <td><span class="tag tag-fixed">Fixed 5 Oct</span></td>
       </tr>
       <tr>
         <td>Low</td>
         <td>Servers named their software and versions in replies, and two services published a full map of their endpoints.</td>
-        <td>Software labels removed on every server, API maps switched off, and standard security headers added to every Atlas web address.</td>
+        <td>Software labels removed on every server, API maps switched off, and standard security headers added to every ATLAS identity web address.</td>
         <td><span class="tag tag-fixed">Fixed 4–5 Oct</span></td>
       </tr>
     </table></div>
@@ -184,7 +184,7 @@
     <div class="review-wrap"><table class="review-table">
       <tr><th>Check</th><th>Result</th></tr>
       <tr><td>Open ports</td><td><span class="tag tag-pass">Pass</span> Only the services each server needs answer. The other 65,532 TCP ports stay silent. IPv6 matches IPv4 exactly, so there's no side door.</td></tr>
-      <tr><td>Device connection port</td><td><span class="tag tag-pass">Pass</span> Each city server answers only to genuine Atlas devices and is invisible to a scanner.</td></tr>
+      <tr><td>Device connection port</td><td><span class="tag tag-pass">Pass</span> Each city server answers only to genuine ATLAS identity devices and is invisible to a scanner.</td></tr>
       <tr><td>Internal services</td><td><span class="tag tag-pass">Pass</span> DNS, management and admin pages on the control server can't be reached from outside.</td></tr>
       <tr><td>Access rules</td><td><span class="tag tag-pass">Pass</span> Every account's devices sit in their own group and can reach only each other.</td></tr>
       <tr><td>Join keys</td><td><span class="tag tag-pass">Pass</span> Every join key ever issued has expired. There are no standing keys.</td></tr>
@@ -197,11 +197,11 @@
     <div class="review-wrap"><table class="review-table">
       <tr><th>From a test account, trying to reach…</th><th>Result</th></tr>
       <tr><td>The other test account</td><td><span class="tag tag-pass">Blocked</span></td></tr>
-      <tr><td>Atlas's control server and a city server</td><td><span class="tag tag-pass">Blocked</span></td></tr>
+      <tr><td>ATLAS identity's control server and a city server</td><td><span class="tag tag-pass">Blocked</span></td></tr>
       <tr><td>The administrator's computer</td><td><span class="tag tag-pass">Blocked</span></td></tr>
       <tr><td>A real subscriber's edge unit</td><td><span class="tag tag-pass">Blocked</span></td></tr>
     </table></div>
-    <p>Each test account could see only itself. The administrator's own computer couldn't reach a subscriber's device either: Atlas staff have no path into customer devices. Afterwards the test accounts, their access groups and both test servers were deleted.</p>
+    <p>Each test account could see only itself. The administrator's own computer couldn't reach a subscriber's device either: ATLAS identity staff have no path into customer devices. Afterwards the test accounts, their access groups and both test servers were deleted.</p>
 
     <h2>Protecting the source code</h2>
     <ul>
@@ -244,7 +244,7 @@
 <a href="https://atlasidentity.net/trust.html" style="color: #C9D3F2; text-decoration: none">Privacy</a>
 <a href="https://atlasidentity.net/privacy.html" style="color: #C9D3F2; text-decoration: none">Privacy policy</a>
 <a href="https://atlasidentity.net/terms.html" style="color: #C9D3F2; text-decoration: none">Terms</a>
-<a href="../../../atlas/pitch/" style="color: #C9D3F2; text-decoration: none">What Atlas is</a>
+<a href="../../../atlas/pitch/" style="color: #C9D3F2; text-decoration: none">What ATLAS identity is</a>
 <a href="https://atlasidentity.net/atlas/how-it-works/" style="color: #C9D3F2; text-decoration: none">How it works</a>
 <a href="https://security.atlasidentity.net/" style="color: #C9D3F2; text-decoration: none">Security</a>
 <a href="https://research.layer9i.com" style="color: #C9D3F2; text-decoration: none">Research</a>
